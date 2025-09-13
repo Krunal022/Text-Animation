@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+    color: #fff;
+    background-color: #111;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 0 8rem;
+}
+
+h1 {
+    text-align: center;
+}
+
+@media (max-width:600px) {
+    #main {
+        padding: 0 1rem;
+    }
+
+    h1 {
+        font-size: 1rem;
+    }
+}
